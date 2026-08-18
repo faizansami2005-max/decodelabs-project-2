@@ -1,0 +1,1215 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+
+    <!-- Required responsive viewport -->
+    <meta
+        name="viewport"
+        content="width=device-width, initial-scale=1.0"
+    >
+
+    <meta
+        name="description"
+        content="DecodeLabs Project 2 — The Art of Fluidity. A mobile-first responsive web layout."
+    >
+
+    <title>DecodeLabs | The Art of Fluidity</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <!-- Modern system + web-safe font stack -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link
+        href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap"
+        rel="stylesheet"
+    >
+</head>
+
+<body>
+
+    <!-- =====================================================
+         BACKGROUND FLUID DECORATION
+    ====================================================== -->
+
+    <div class="page-water page-water--one" aria-hidden="true"></div>
+    <div class="page-water page-water--two" aria-hidden="true"></div>
+
+
+    <!-- =====================================================
+         HEADER / NAVIGATION
+    ====================================================== -->
+
+    <header class="site-header">
+
+        <div class="container header-inner">
+
+            <a href="#home" class="brand" aria-label="DecodeLabs home">
+
+                <span class="brand-mark" aria-hidden="true">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </span>
+
+                <span class="brand-text">
+                    <strong>Decode</strong><span>Labs</span>
+                </span>
+
+            </a>
+
+
+            <!-- Desktop navigation -->
+
+            <nav class="desktop-nav" aria-label="Primary navigation">
+
+                <a href="#home">Home</a>
+                <a href="#principles">Principles</a>
+                <a href="#architecture">Architecture</a>
+                <a href="#accessibility">Accessibility</a>
+
+                <a href="#implementation" class="nav-button">
+                    Project 2
+                </a>
+
+            </nav>
+
+
+            <!-- Mobile popover navigation
+                 No JavaScript required -->
+
+            <button
+                class="menu-trigger"
+                popovertarget="mobile-navigation"
+                aria-label="Open navigation menu"
+            >
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+
+
+            <nav
+                id="mobile-navigation"
+                class="mobile-nav"
+                popover
+                aria-label="Mobile navigation"
+            >
+
+                <div class="mobile-nav__top">
+
+                    <span class="mobile-nav__label">
+                        MENU
+                    </span>
+
+                    <button
+                        class="mobile-close"
+                        popovertarget="mobile-navigation"
+                        aria-label="Close navigation menu"
+                    >
+                        ×
+                    </button>
+
+                </div>
+
+                <a href="#home">Home</a>
+                <a href="#principles">Principles</a>
+                <a href="#architecture">Architecture</a>
+                <a href="#accessibility">Accessibility</a>
+                <a href="#implementation">Implementation</a>
+
+            </nav>
+
+        </div>
+
+    </header>
+
+
+
+    <main id="home">
+
+        <!-- =================================================
+             HERO
+        ================================================== -->
+
+        <section class="hero">
+
+            <div class="container hero-grid">
+
+                <div class="hero-content">
+
+                    <div class="eyebrow">
+                        <span class="eyebrow-dot"></span>
+                        FRONTEND DEVELOPMENT · PROJECT 02
+                    </div>
+
+                    <h1>
+                        The Art of
+                        <span>Fluidity.</span>
+                    </h1>
+
+                    <p class="hero-description">
+                        Building responsive architectures from
+                        the content out — where every layout
+                        adapts naturally from desktop to mobile.
+                    </p>
+
+
+                    <div class="hero-actions">
+
+                        <a href="#principles" class="button button--primary">
+                            Explore the system
+                            <span>↗</span>
+                        </a>
+
+                        <a href="#implementation" class="button button--secondary">
+                            View checklist
+                        </a>
+
+                    </div>
+
+
+                    <div class="hero-meta">
+
+                        <div>
+                            <strong>01</strong>
+                            <span>Fluid<br>Content</span>
+                        </div>
+
+                        <div>
+                            <strong>02</strong>
+                            <span>Adaptive<br>Layout</span>
+                        </div>
+
+                        <div>
+                            <strong>03</strong>
+                            <span>Seamless<br>Experience</span>
+                        </div>
+
+                    </div>
+
+                </div>
+
+
+                <!-- Hero visual -->
+
+                <div class="hero-visual" aria-label="Responsive device illustration">
+
+                    <div class="visual-glow"></div>
+
+                    <div class="water-stream water-stream--hero">
+                        <span></span>
+                        <span></span>
+                        <span></span>
+                    </div>
+
+
+                    <!-- Phone -->
+
+                    <div class="device device--phone">
+
+                        <div class="device-speaker"></div>
+
+                        <div class="device-screen">
+
+                            <div class="screen-top">
+                                <span></span>
+                                <i></i>
+                            </div>
+
+                            <div class="screen-wave"></div>
+
+                            <div class="screen-content">
+                                <span></span>
+                                <span></span>
+                                <span></span>
+                            </div>
+
+                        </div>
+
+                    </div>
+
+
+                    <!-- Tablet -->
+
+                    <div class="device device--tablet">
+
+                        <div class="device-screen">
+
+                            <div class="tablet-wave"></div>
+
+                            <div class="screen-lines">
+                                <span></span>
+                                <span></span>
+                                <span></span>
+                            </div>
+
+                        </div>
+
+                        <div class="device-button"></div>
+
+                    </div>
+
+
+                    <!-- Desktop -->
+
+                    <div class="device device--desktop">
+
+                        <div class="monitor-screen">
+
+                            <div class="monitor-nav">
+                                <span></span>
+                                <span></span>
+                                <span></span>
+                            </div>
+
+                            <div class="monitor-wave"></div>
+
+                            <div class="monitor-layout">
+                                <span></span>
+                                <span></span>
+                                <span></span>
+                            </div>
+
+                        </div>
+
+                        <div class="monitor-stand"></div>
+                        <div class="monitor-base"></div>
+
+                    </div>
+
+
+                    <div class="visual-caption">
+                        <span>RESPONSIVE</span>
+                        <span>100%</span>
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+
+        <!-- =================================================
+             FLUIDITY INTRO
+        ================================================== -->
+
+        <section class="section section--intro" id="principles">
+
+            <div class="container">
+
+                <div class="section-heading">
+
+                    <div>
+                        <span class="section-number">01 /</span>
+
+                        <h2>
+                            Content is
+                            <span>like water.</span>
+                        </h2>
+                    </div>
+
+                    <p>
+                        Instead of forcing content into fixed dimensions,
+                        let the layout adapt to the space available.
+                    </p>
+
+                </div>
+
+
+                <div class="fluid-comparison">
+
+                    <!-- Old way -->
+
+                    <article class="comparison-card comparison-card--old">
+
+                        <div class="card-label">
+                            <span class="label-dot"></span>
+                            THE OLD WAY
+                        </div>
+
+                        <div class="broken-layout">
+
+                            <div class="broken-box broken-box--one">
+                                <span></span>
+                            </div>
+
+                            <div class="crack crack--one"></div>
+                            <div class="crack crack--two"></div>
+
+                            <span class="failure-label">
+                                STRUCTURAL FAILURE
+                            </span>
+
+                        </div>
+
+                        <h3>
+                            Fixed thinking
+                        </h3>
+
+                        <p>
+                            Rigid dimensions create fragile layouts
+                            when the available space changes.
+                        </p>
+
+                    </article>
+
+
+                    <!-- Fluid way -->
+
+                    <article class="comparison-card comparison-card--fluid">
+
+                        <div class="card-label">
+                            <span class="label-dot"></span>
+                            THE FLUID WAY
+                        </div>
+
+                        <div class="water-cup">
+
+                            <div class="water-ribbon"></div>
+
+                            <div class="cup">
+                                <div class="cup-water"></div>
+                            </div>
+
+                        </div>
+
+                        <blockquote>
+                            “You put water into a cup,
+                            it becomes the cup.”
+                        </blockquote>
+
+                        <h3>
+                            Adaptive thinking
+                        </h3>
+
+                        <p>
+                            Content changes shape naturally as the
+                            container and viewport change.
+                        </p>
+
+                    </article>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+
+        <!-- =================================================
+             VIEWPORT / META
+        ================================================== -->
+
+        <section class="section viewport-section">
+
+            <div class="container">
+
+                <div class="code-card">
+
+                    <div class="code-header">
+
+                        <div class="window-controls">
+                            <i></i>
+                            <i></i>
+                            <i></i>
+                        </div>
+
+                        <span>
+                            responsive.html
+                        </span>
+
+                    </div>
+
+                    <div class="code-body">
+
+                        <div class="code-line">
+                            <span class="line-number">01</span>
+                            <code>
+                                <span class="tag">&lt;meta</span>
+                                <span class="attribute">name</span>=
+                                <span class="string">"viewport"</span>
+                                <span class="tag">&gt;</span>
+                            </code>
+                        </div>
+
+                        <div class="code-line">
+                            <span class="line-number">02</span>
+                            <code>
+                                <span class="attribute">content</span>=
+                                <span class="string">
+                                    "width=device-width, initial-scale=1.0"
+                                </span>
+                            </code>
+                        </div>
+
+                        <div class="code-line">
+                            <span class="line-number">03</span>
+                            <code>
+                                <span class="comment">
+                                    /* The device becomes the viewport. */
+                                </span>
+                            </code>
+                        </div>
+
+                    </div>
+
+                </div>
+
+
+                <div class="viewport-result">
+
+                    <div>
+                        <span class="result-number">01</span>
+                        <h2>
+                            One system.<br>
+                            <span>Every screen.</span>
+                        </h2>
+                    </div>
+
+                    <div class="viewport-stats">
+
+                        <div>
+                            <strong>320px</strong>
+                            <span>Mobile</span>
+                        </div>
+
+                        <div>
+                            <strong>768px</strong>
+                            <span>Tablet</span>
+                        </div>
+
+                        <div>
+                            <strong>1440px</strong>
+                            <span>Desktop</span>
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+
+        <!-- =================================================
+             MOBILE FIRST
+        ================================================== -->
+
+        <section class="section mobile-first">
+
+            <div class="container">
+
+                <div class="section-heading section-heading--center">
+
+                    <span class="section-number">
+                        02 / RESPONSIVE LOGIC
+                    </span>
+
+                    <h2>
+                        Mobile first.
+                        <span>Always.</span>
+                    </h2>
+
+                    <p>
+                        Start with the smallest useful experience,
+                        then progressively enhance it as space increases.
+                    </p>
+
+                </div>
+
+
+                <div class="responsive-path">
+
+                    <article class="responsive-card responsive-card--mobile">
+
+                        <div class="responsive-icon">
+                            01
+                        </div>
+
+                        <div class="mini-device mini-device--phone">
+                            <div></div>
+                        </div>
+
+                        <span class="responsive-label">
+                            MOBILE CORE
+                        </span>
+
+                        <h3>
+                            Base CSS
+                        </h3>
+
+                        <p>
+                            Essential content, comfortable spacing
+                            and touch-friendly controls.
+                        </p>
+
+                    </article>
+
+
+                    <div class="path-arrow">
+                        →
+                    </div>
+
+
+                    <article class="responsive-card responsive-card--tablet">
+
+                        <div class="responsive-icon">
+                            02
+                        </div>
+
+                        <div class="mini-device mini-device--tablet">
+                            <div></div>
+                        </div>
+
+                        <span class="responsive-label">
+                            TABLET
+                        </span>
+
+                        <h3>
+                            Layout Enhancement
+                        </h3>
+
+                        <p>
+                            More breathing room and additional
+                            columns become available.
+                        </p>
+
+                    </article>
+
+
+                    <div class="path-arrow">
+                        →
+                    </div>
+
+
+                    <article class="responsive-card responsive-card--desktop">
+
+                        <div class="responsive-icon">
+                            03
+                        </div>
+
+                        <div class="mini-device mini-device--desktop">
+                            <div></div>
+                        </div>
+
+                        <span class="responsive-label">
+                            DESKTOP
+                        </span>
+
+                        <h3>
+                            Full Composition
+                        </h3>
+
+                        <p>
+                            Grid structures, navigation and
+                            supporting content expand naturally.
+                        </p>
+
+                    </article>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+
+        <!-- =================================================
+             BREAKPOINTS
+        ================================================== -->
+
+        <section class="section breakpoints-section" id="architecture">
+
+            <div class="container">
+
+                <div class="section-heading">
+
+                    <div>
+                        <span class="section-number">03 /</span>
+
+                        <h2>
+                            Breakpoints are bridges,
+                            <span>not fences.</span>
+                        </h2>
+                    </div>
+
+                    <p>
+                        Breakpoints should respond to the content,
+                        not to a collection of arbitrary device names.
+                    </p>
+
+                </div>
+
+
+                <div class="breakpoint-visual">
+
+                    <div class="breakpoint-track">
+
+                        <div class="breakpoint-line"></div>
+
+                        <div class="breakpoint-point">
+                            <span>0px</span>
+                            <i></i>
+                        </div>
+
+                        <div class="breakpoint-point">
+                            <span>480px</span>
+                            <i></i>
+                        </div>
+
+                        <div class="breakpoint-point active">
+                            <span>768px</span>
+                            <i></i>
+                        </div>
+
+                        <div class="breakpoint-point">
+                            <span>1024px</span>
+                            <i></i>
+                        </div>
+
+                    </div>
+
+
+                    <div class="breakpoint-panels">
+
+                        <div class="bp-panel bp-panel--small">
+                            <span></span>
+                        </div>
+
+                        <div class="bp-panel bp-panel--medium">
+                            <span></span>
+                            <span></span>
+                        </div>
+
+                        <div class="bp-panel bp-panel--large">
+                            <span></span>
+                            <span></span>
+                            <span></span>
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+
+        <!-- =================================================
+             FLEXBOX + GRID
+        ================================================== -->
+
+        <section class="section architecture-section">
+
+            <div class="container">
+
+                <div class="architecture-grid">
+
+                    <!-- Flexbox -->
+
+                    <article class="architecture-card">
+
+                        <div class="architecture-card__number">
+                            04
+                        </div>
+
+                        <span class="architecture-card__type">
+                            ONE-DIMENSIONAL
+                        </span>
+
+                        <h2>
+                            Flexbox
+                        </h2>
+
+                        <p>
+                            The specialist for arranging components
+                            along one axis.
+                        </p>
+
+
+                        <div class="flex-demo">
+
+                            <div class="flex-demo__column">
+                                <span></span>
+                                <span></span>
+                                <span></span>
+                            </div>
+
+                            <div class="flex-demo__arrow">
+                                →
+                            </div>
+
+                            <div class="flex-demo__row">
+                                <span></span>
+                                <span></span>
+                                <span></span>
+                            </div>
+
+                        </div>
+
+
+                        <div class="code-pill">
+                            display: flex;
+                        </div>
+
+                    </article>
+
+
+                    <!-- Grid -->
+
+                    <article class="architecture-card architecture-card--grid">
+
+                        <div class="architecture-card__number">
+                            05
+                        </div>
+
+                        <span class="architecture-card__type">
+                            TWO-DIMENSIONAL
+                        </span>
+
+                        <h2>
+                            CSS Grid
+                        </h2>
+
+                        <p>
+                            The architect for complex rows,
+                            columns and page-level structures.
+                        </p>
+
+
+                        <div class="grid-demo">
+
+                            <span></span>
+                            <span></span>
+                            <span></span>
+                            <span></span>
+                            <span></span>
+                            <span></span>
+
+                        </div>
+
+
+                        <div class="code-pill">
+                            grid-template-columns:
+                            repeat(auto-fit, minmax(180px, 1fr));
+                        </div>
+
+                    </article>
+
+                </div>
+
+
+                <div class="harmony-note">
+
+                    <div class="harmony-icon">
+                        +
+                    </div>
+
+                    <div>
+                        <span>ARCHITECTURAL HARMONY</span>
+                        <strong>
+                            Grid for the house.
+                            Flexbox for the furniture.
+                        </strong>
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+
+        <!-- =================================================
+             FLUID TYPOGRAPHY
+        ================================================== -->
+
+        <section class="section typography-section">
+
+            <div class="container typography-layout">
+
+                <div>
+
+                    <span class="section-number">
+                        06 / FLUID TYPE
+                    </span>
+
+                    <h2>
+                        Type that
+                        <span>breathes.</span>
+                    </h2>
+
+                    <p>
+                        Use viewport-aware values so typography
+                        grows smoothly instead of jumping between
+                        fixed sizes.
+                    </p>
+
+                    <div class="code-pill code-pill--large">
+                        font-size: clamp(1rem, 2.5vw, 2rem);
+                    </div>
+
+                </div>
+
+
+                <div class="type-demo">
+
+                    <span class="type-min">
+                        MIN
+                    </span>
+
+                    <div class="type-scale">
+                        Aa
+                    </div>
+
+                    <span class="type-max">
+                        MAX
+                    </span>
+
+                    <div class="type-line"></div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+
+        <!-- =================================================
+             ACCESSIBILITY
+        ================================================== -->
+
+        <section
+            class="section accessibility-section"
+            id="accessibility"
+        >
+
+            <div class="container">
+
+                <div class="section-heading section-heading--center">
+
+                    <span class="section-number">
+                        07 / ACCESSIBILITY
+                    </span>
+
+                    <h2>
+                        Accessibility is
+                        <span>non-negotiable.</span>
+                    </h2>
+
+                    <p>
+                        Responsive design is not only about fitting
+                        the screen. It is also about making controls
+                        comfortable and usable.
+                    </p>
+
+                </div>
+
+
+                <div class="accessibility-grid">
+
+                    <article class="access-card">
+
+                        <div class="access-card__icon">
+                            44
+                        </div>
+
+                        <h3>
+                            Touch targets
+                        </h3>
+
+                        <p>
+                            Interactive controls provide a generous
+                            area for finger interaction.
+                        </p>
+
+                        <div class="target-demo">
+                            <span></span>
+                        </div>
+
+                        <strong>
+                            44 × 44 minimum
+                        </strong>
+
+                    </article>
+
+
+                    <article class="access-card">
+
+                        <div class="access-card__icon">
+                            Z
+                        </div>
+
+                        <h3>
+                            Zoom friendly
+                        </h3>
+
+                        <p>
+                            Layouts remain usable when users increase
+                            the browser zoom level.
+                        </p>
+
+                        <div class="zoom-demo">
+                            <span>125%</span>
+                            <span>150%</span>
+                            <span>200%</span>
+                        </div>
+
+                    </article>
+
+
+                    <article class="access-card">
+
+                        <div class="access-card__icon">
+                            ✓
+                        </div>
+
+                        <h3>
+                            Clear hierarchy
+                        </h3>
+
+                        <p>
+                            Semantic structure and visual hierarchy
+                            keep information easy to understand.
+                        </p>
+
+                        <div class="hierarchy-demo">
+                            <span></span>
+                            <span></span>
+                            <span></span>
+                        </div>
+
+                    </article>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+
+        <!-- =================================================
+             IMPLEMENTATION CHECKLIST
+        ================================================== -->
+
+        <section
+            class="section checklist-section"
+            id="implementation"
+        >
+
+            <div class="container">
+
+                <div class="checklist-shell">
+
+                    <div class="checklist-heading">
+
+                        <span class="section-number">
+                            PROJECT 2
+                        </span>
+
+                        <h2>
+                            Implementation
+                            <span>Checklist.</span>
+                        </h2>
+
+                        <p>
+                            The responsive foundations used throughout
+                            this project.
+                        </p>
+
+                    </div>
+
+
+                    <div class="checklist">
+
+                        <div class="check-item">
+                            <span class="check-icon">✓</span>
+
+                            <div>
+                                <strong>
+                                    Meta viewport
+                                </strong>
+
+                                <small>
+                                    width=device-width
+                                </small>
+                            </div>
+                        </div>
+
+
+                        <div class="check-item">
+                            <span class="check-icon">✓</span>
+
+                            <div>
+                                <strong>
+                                    Mobile-first base CSS
+                                </strong>
+
+                                <small>
+                                    Small screen foundation
+                                </small>
+                            </div>
+                        </div>
+
+
+                        <div class="check-item">
+                            <span class="check-icon">✓</span>
+
+                            <div>
+                                <strong>
+                                    CSS Grid + Flexbox
+                                </strong>
+
+                                <small>
+                                    Layout + components
+                                </small>
+                            </div>
+                        </div>
+
+
+                        <div class="check-item">
+                            <span class="check-icon">✓</span>
+
+                            <div>
+                                <strong>
+                                    Fluid units
+                                </strong>
+
+                                <small>
+                                    %, rem, vw, clamp()
+                                </small>
+                            </div>
+                        </div>
+
+
+                        <div class="check-item">
+                            <span class="check-icon">✓</span>
+
+                            <div>
+                                <strong>
+                                    Hamburger navigation
+                                </strong>
+
+                                <small>
+                                    Native popover navigation
+                                </small>
+                            </div>
+                        </div>
+
+
+                        <div class="check-item">
+                            <span class="check-icon">✓</span>
+
+                            <div>
+                                <strong>
+                                    Accessible interaction
+                                </strong>
+
+                                <small>
+                                    Touch targets + zoom support
+                                </small>
+                            </div>
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+
+        <!-- =================================================
+             FINAL CTA
+        ================================================== -->
+
+        <section class="final-section">
+
+            <div class="container final-content">
+
+                <div class="final-water" aria-hidden="true">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </div>
+
+                <span class="final-kicker">
+                    DECODELABS · FRONTEND DEVELOPMENT
+                </span>
+
+                <h2>
+                    Build once.
+                    <span>Adapt everywhere.</span>
+                </h2>
+
+                <p>
+                    Responsive design is not a collection of
+                    breakpoints. It is a way of thinking.
+                </p>
+
+                <a href="#home" class="button button--light">
+                    Back to top ↑
+                </a>
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+
+    <!-- =====================================================
+         FOOTER
+    ====================================================== -->
+
+    <footer class="site-footer">
+
+        <div class="container footer-inner">
+
+            <a href="#home" class="brand brand--footer">
+
+                <span class="brand-mark" aria-hidden="true">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </span>
+
+                <span class="brand-text">
+                    <strong>Decode</strong><span>Labs</span>
+                </span>
+
+            </a>
+
+
+            <p>
+                Project 2 · Responsive Web Layout
+            </p>
+
+
+            <span>
+                © 2026 DecodeLabs
+            </span>
+
+        </div>
+
+    </footer>
+
+</body>
+</html>
